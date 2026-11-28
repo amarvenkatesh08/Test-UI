@@ -8,7 +8,7 @@ const { CheckoutPage } = require('../pages/CheckoutPage');
 test('@Webst Client App login', async ({ page }) => {
    const email = 'anshika@gmail.com';
    const password = 'Iamking@000';
-   const productName = 'ZARA COAT 4';
+   const productName = 'ZARA COAT 3';
 
    const loginPage = new LoginPage(page);
    const dashboardPage = new DashboardPage(page);
